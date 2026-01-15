@@ -1,0 +1,221 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    overflow-x: none;
+    box-sizing: border-box;
+}
+
+body {
+    background-color:  #F5F5F7;
+    font-family: "Inter", sans-serif;
+    width: 100%;
+    height: 100vh;
+}
+
+header {
+    width: 100%;
+    padding: 20px;
+    text-align: center;
+    background-color: #F5F5F7;
+
+
+    .logo {
+        color:#5B47D1;
+        font-weight: 700;
+        font-size: 24px;
+        display: inline;
+        padding: 15px 25px;
+        text-decoration: none;
+    }
+
+    nav {
+        display: inline-block;
+
+        ul { 
+            li {
+                display: inline;
+                list-style: none;
+                padding: 10px 20px;
+                
+                
+                a {
+                    text-decoration: none;
+                    color: black;
+                }
+            }
+
+
+
+           
+        }
+
+        
+        
+    }
+    
+}
+
+.hero {
+    background-image: url(/css-intro-Bolqo/assets/images/hero_bg.jpg);
+    background-size: cover;
+    background-position: center;
+    height: 400px;
+    width: 100%;
+    text-align: center;
+    color: white;
+
+    h1 {
+        font-family: "Inter", sans-serif;
+        padding-top: 131px;
+        padding-bottom: 37px;
+        font-size: 48px;
+        font-weight: 700;
+        font-style: bold; 
+    }
+}
+
+main {
+    text-align: center;
+}
+
+h2 {
+    font-size: 36px;
+    font-weight: 700;
+    font-style: bold;
+    flex: none;
+    padding: 40px;
+}
+
+        
+.blog {
+    text-align: center;
+    padding: 20px;
+    
+    article {
+        display: inline-block;
+        width: 360px;
+        height: 472px;
+        margin: 10px;
+        
+        figure {
+            text-align: left;
+            width: 100%;
+            height: 472px;
+            background-color: white;
+            
+            .violet {
+                width: 100%;
+                height: 240px;
+                background-color: #C7B8FF;
+            }
+             .pink {
+                width: 100%;
+                height: 240px;
+                background-color: #FFB8D8;
+            }
+             .blue {
+                width: 100%;
+                height: 240px;
+                background-color: #B8E0FF;
+            }
+            .green {
+                width: 100%;
+                height: 240px;
+                background-color: #D4FFB8;
+            }
+             .brown {
+                width: 100%;
+                height: 240px;
+                background-color: #FFE4B8;
+            }
+             .orange {
+                width: 100%;
+                height: 240px;
+                background-color: #FFD4B8;
+            }
+            
+
+            figcaption {
+                padding: 20px;
+                gap: 10px;
+
+                h3 {
+                    font-size: 22px;
+                    font-weight: 600;
+                    font-style: bold;
+                    padding-top: 10px;
+                }
+            }
+        }
+    }
+}
+
+footer {
+    background-color: #252424;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+    .container {
+        width: 1240px;
+        text-align: left;
+    }
+
+    .sitemap {
+        text-align: left;
+        margin: 40px ;
+
+        article {
+            display: inline-block;
+            padding-right: 100px;
+
+                h3 {
+                    font-size: 22px;
+                    font-weight: 600;
+                    font-style: bold;
+                    padding-top: 0px;
+                    color: white;
+                    text-align: left;
+                }
+                
+                p {
+                    color: #A1A1A6;
+                    font-size: 14px;
+                    font-style: normal;
+                    font-weight: 600;
+                    text-align: left;
+                }
+                
+                a {
+                    color: #A1A1A6;
+                    font-size: 14px;
+                    font-style: normal;
+                    font-weight: 600;
+                    text-decoration: none;
+                    text-align: left;
+                }
+
+
+        }
+    }
+}
+
+.footer-title {
+    width: 100%;
+    height: fit-content;
+
+    p {
+        color: #86868B;
+        background-color: #020202;
+        font-size: 13px;
+        font-style: normal;
+        font-weight: 600;
+        text-align: center;
+        padding: 20px;
+    }
+}
+
+
